@@ -49,8 +49,11 @@ Client (Idempotency-Key: UUID)
 
 The complete commercial starter kit includes the full Java 21 / Spring Boot 3.4 source code, multi-stage `Dockerfile`, `docker-compose.yml`, Testcontainers concurrency suite, and the **`SYSTEM_DESIGN_AND_INTERVIEW_GUIDE.md`** (architecture deep-dive & Senior Java / System Design interview Q&A in English and Russian):
 
-* **International Cards (Boosty EN — ~$25):** [Download Full Starter Kit on Boosty](https://boosty.to)
+![System Design & Interview Guide Preview](guide-preview.png)
+
+
+* **International Cards (Boosty EN — ~$25):** [Download Full Starter Kit on Boosty](https://boosty.to/neuropulse_dev/posts/2e27d4ab-3b5a-43ce-9b0f-fa9f0bd4cbf6)
 * **International Cards / Alternative Checkout (Lava.top — $25):** [Download Full Starter Kit on Lava.top](https://app.lava.top/products/43a72692-c2ec-459c-ac58-9f4c21401fde)
-* **Для покупателей из РФ (Boosty RU — 1 990 ₽):** [Скачать полный исходник + гайд по System Design на Boosty](https://boosty.to)
+* **Для покупателей из РФ (Boosty RU — 1 990 ₽):** [Скачать полный исходник + гайд по System Design на Boosty](https://boosty.to/neuropulse_dev/posts/61a41cc6-843e-40ac-b34d-1ec16643e6a0)
 
 *(Instant automated ZIP archive delivery right after payment.)*
