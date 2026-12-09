@@ -45,6 +45,19 @@ Client (Idempotency-Key: UUID)
 
 ---
 
+---
+
+## Live VPS Stress-Test Proof (Amsterdam, 100 Concurrent Threads)
+
+Tested under a flash-sale burst of **1,000 concurrent booking requests** targeting **10 VIP seats** (`SELECT ... FOR UPDATE` + Redis idempotency + transactional outbox):
+
+* **Sold (`201 Created`):** 10 / 10 VIP seats
+* **Safely Rejected (`409 Conflict`):** 990 requests
+* **Double Bookings:** **0 (Strict Zero)**
+
+![Amsterdam VPS High-Load Benchmark](bench.jpg)
+
+
 ## Get the Full Production Starter Kit + System Design Guide
 
 The complete commercial starter kit includes the full Java 21 / Spring Boot 3.4 source code, multi-stage `Dockerfile`, `docker-compose.yml`, Testcontainers concurrency suite, and the **`SYSTEM_DESIGN_AND_INTERVIEW_GUIDE.md`** (architecture deep-dive & Senior Java / System Design interview Q&A in English and Russian):
