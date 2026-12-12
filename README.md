@@ -70,3 +70,9 @@ The complete commercial starter kit includes the full Java 21 / Spring Boot 3.4 
 * **Для покупателей из РФ (Boosty RU — 1 990 ₽):** [Скачать полный исходник + гайд по System Design на Boosty](https://boosty.to/neuropulse_dev/posts/61a41cc6-843e-40ac-b34d-1ec16643e6a0)
 
 *(Instant automated ZIP archive delivery right after payment.)*
+
+---
+
+### 🔥 Save $23 with the All-in-One Backend Bundle
+Get **all 3 production-ready kits** (High-Load Concert Ticket Booking + Race-Condition Booking Service + Autonomous AI News Aggregator) for **$49** instead of $72:
+👉 **[Get the All-in-One Java & AI Backend Bundle ($49)](https://app.lava.top/products/b59a212d-d4aa-4a18-9c2b-e0f2c43be58e)**
